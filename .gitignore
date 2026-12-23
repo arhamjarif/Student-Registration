@@ -1,4 +1,0 @@
-/config/config.php
-/uploads/*
-!/uploads/.gitkeep
-*.zip

@@ -1,5 +1,8 @@
-# Student Registration
+
+# Digital Registration Platform for Academic and Extracurricular Activities
+
 ## Overview
+
 This project is a Student registration hub allowing four distinct types of registration:
 - Student Detail
 - Student Course
@@ -7,6 +10,7 @@ This project is a Student registration hub allowing four distinct types of regis
 - Student Club
 
 ## Features
+
 Every form of registration showcases:
 - MVC format
 - CSS
@@ -16,3 +20,12 @@ Every form of registration showcases:
 - AJAX & JSON
 - Database communication (mysql)
 - Basic web security
+
+## Contributions
+
+| Contributer | Contribution |
+| --- | --- |
+| 1. [Arham Jarif Alam](https://github.com/arhamjarif) | Event Registration, Landing page |
+| 2. [Mehrah Khan](https://github.com/Lami-gif) | Course Registration |
+| 3. [Sadia Islam Koli](https://github.com/Koli-11) | Student Detail Registration |
+| 4. [Md. Raihan Rafi](https://github.com/GitWithRaihan) | Club Registration |

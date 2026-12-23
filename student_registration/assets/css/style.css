@@ -1,0 +1,673 @@
+/* ---------- Body ---------- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    background-color: #eaf2ff;
+    color: #222;
+}
+
+
+/* ---------- Navigation Bar ---------- */
+.navbar {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #234b9b;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #527fce;
+}
+
+
+/* ---------- Heading ---------- */
+
+/* Registration Heading */
+.registration-title {
+    background-color: #234b9b;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Required Message */
+.required-note {
+    color: red;
+    text-align: left;
+    margin-left: 0;
+    padding-left: 0;
+    position: relative;
+    left: 630px;
+}
+
+/* Center Description and Required Message */
+.registration-page .form-description{
+ 
+    text-align: center;
+}
+
+.form-description {
+    text-align: center;
+}
+
+
+/* ---------- Registration Form ---------- */
+form {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #d3e1fa;
+    border-radius: 10px;
+}
+
+
+/* ---------- Fieldset ---------- */
+fieldset {
+    border: 1px solid #b7ccef;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #234b9b;
+    font-weight: bold;
+    padding: 5px;
+}
+
+
+/* ---------- Input Fields ---------- */
+input[type=text],
+input[type=password],
+input[type=date],
+input[type=file],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #b7ccef;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+
+/* ---------- Radio Buttons ---------- */
+input[type=radio] {
+    margin: 10px 5px;
+}
+
+
+/* ---------- Form Buttons ---------- */
+.form-buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #315db5;
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #23458c;
+}
+
+.reset-btn {
+    background-color: #829bc5;
+}
+
+
+/* ---------- Login Link ---------- */
+.login-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login-link a {
+    color: #234b9b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* ---------- Login Page ---------- */
+.login-container {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 10px;
+    background-color: #ffffff;
+    border: 1px solid #d3e1fa;
+    border-radius: 10px;
+}
+/* Login Page Main Header */
+.login-page .site-title {
+    text-align: center;
+    color: white;
+    background-color: #234b9b;
+    padding: 10px;
+    border: 1px solid #234b9b;
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+.login-container h2 {
+    text-align: center;
+    color: #234b9b;
+}
+
+.login-container input[type=text],
+.login-container input[type=password] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #b7ccef;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.login-container button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.last-line {
+    text-align: center;
+    margin-top: 20px;
+}
+.login-container .login-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+/* ---------- Website Header ---------- */
+.site-title {
+    text-align: center;
+    color: #234b9b;
+    background-color: #d3e1fa;
+    padding: 20px;
+    border: 1px solid #b7ccef;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+/* ---------- Login Page Header ---------- */
+.login-title {
+    
+    text-align: center;
+}
+ 
+
+
+/* ---------- Success Page ---------- */
+.success-box {
+    max-width: 550px;
+    margin: 100px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border: 1px solid #d3e1fa;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.success-box p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+
+/* ---------- Dashboard Page ---------- */
+
+.dashboard-page {
+    background-color: #f4f8ff;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Navigation Bar */
+.dashboard-page .navbar {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.dashboard-page .nav-links {
+   list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.dashboard-page .nav-links a {
+    text-decoration: none;
+    color: #234b9b;
+    font-weight: bold;
+}
+
+.dashboard-page .nav-links a:hover {
+    color: #527fce;
+}
+
+/* Welcome Header */
+.dashboard-title {
+    
+    color: #555;
+    text-align: center;
+    padding: 20px;
+    
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Welcome Messages */
+.dashboard-page > p {
+    text-align: center;
+    color: #555;
+    margin: 10px;
+}
+
+/* Student Information Heading */
+.dashboard-page h3 {
+    max-width: 750px;
+    margin: 30px auto 15px;
+    padding: 15px;
+    background-color: #234b9b;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Student Photo */
+.dashboard-page > img {
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid #b7ccef;
+    border-radius: 50%;
+    margin: 20px auto;
+}
+
+/* Student Information Box */
+.student-info {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 20px 25px;
+    background-color: white;
+    border: 1px solid #d3e1fa;
+    border-radius: 10px;
+}
+
+/* Individual Information */
+.student-info p {
+    padding: 10px;
+    margin: 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.student-info p:last-child {
+    border-bottom: none;
+}
+
+.student-info strong {
+    color: #234b9b;
+}
+
+/* Admin Button */
+.dashboard-page button {
+    display: block;
+    margin: 25px auto;
+    background-color: #234b9b;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.dashboard-page button:hover {
+    background-color: #183873;
+}
+
+
+/* ---------- Registered Students Page ---------- */
+
+.registered-page {
+    background-color: #f4f8ff;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Navigation Bar */
+.registered-page .navbar {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.registered-page .nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.registered-page .nav-links a {
+    text-decoration: none;
+    color: #234b9b;
+    font-weight: bold;
+}
+
+.registered-page .nav-links a:hover {
+    color: #527fce;
+}
+
+/* Page Header */
+.registered-page .registered-title {
+    color: #555;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Search Form */
+.registered-page input[type="text"] {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #b8cbea;
+    border-radius: 5px;
+}
+
+.registered-page form button {
+    background: none;
+    color: #234b9b;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    font-size: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.registered-page button:hover {
+    background-color: #527fce;
+}
+
+.registered-page form a,
+.registered-page > a {
+    color: #234b9b;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+/* Total Students */
+.registered-page p {
+    font-weight: bold;
+    margin: 20px 0;
+    color: #234b9b;
+}
+
+
+/* Table Design */
+
+.registered-page table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 20px;
+}
+
+.registered-page table th,
+.registered-page table td {
+    border: 1px solid #234b9b;
+    padding: 12px;
+    text-align: center;
+}
+
+.registered-page table th {
+    background-color: #234b9b;
+    color: white;
+}
+
+.registered-page table td {
+    color: #333;
+}
+
+.registered-page table tr:nth-child(even) {
+    background-color: #f4f8ff;
+}
+
+.registered-page table tr:hover {
+    background-color: #e5efff;
+}
+
+.registered-page .empty {
+    text-align: center;
+    padding: 20px;
+}
+.registered-page table,
+.registered-page th,
+.registered-page td {
+    border: 2px solid blue;
+}
+
+.registered-page table {
+    border-collapse: collapse;
+    width: 100%;
+}
+/* Actions Column */
+
+.registered-page td form {
+    display: inline;
+}
+
+.registered-page td a {
+    color: #234b9b;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0;
+}
+
+.registered-page td form button[type="submit"] {
+    background-color: transparent;
+    color: #234b9b;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font-size: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.registered-page td a:hover,
+.registered-page td form button[type="submit"]:hover {
+    color: #527fce;
+}
+.registered-page td form {
+    display: inline-block !important;
+    margin: 0 !important;
+    vertical-align: middle;
+}
+
+.registered-page td a {
+    display: inline-block;
+    vertical-align: middle;
+}
+.registered-page td form {
+    display: inline-block !important;
+    margin: 0 !important;
+    vertical-align: middle;
+}
+
+.registered-page td a {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* ---------- Edit Student Page ---------- */
+
+.edit-page {
+    background-color: #f4f8ff;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Site Header */
+.edit-page .site-title {
+    background-color: #234b9b;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 0;
+}
+
+/* Navigation Bar */
+.edit-page .navbar {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.edit-page .nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.edit-page .nav-links a {
+    text-decoration: none;
+    color: #234b9b;
+    font-weight: bold;
+}
+
+.edit-page .nav-links a:hover {
+    color: #527fce;
+}
+
+/* Edit Form Container */
+.edit-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #d3e1fa;
+    border-radius: 10px;
+}
+
+/* Page Heading */
+.edit-title {
+    color: #555;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Form Fields */
+.edit-form .form-group {
+    margin-bottom: 18px;
+}
+
+.edit-form label {
+    display: block;
+    margin-bottom: 7px;
+    color: #234b9b;
+    font-weight: bold;
+}
+
+.edit-form input,
+.edit-form textarea,
+.edit-form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b8cbea;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.edit-form textarea {
+    resize: vertical;
+}
+
+/* Error Messages */
+.edit-form .error,
+.general-error {
+    display: block;
+    color: red;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Form Buttons */
+.edit-form .form-buttons {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.edit-form button {
+    background-color: #234b9b;
+    color: white;
+    padding: 11px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.edit-form button:hover {
+    background-color: #527fce;
+}
+
+.edit-form .form-buttons a {
+    color: #234b9b;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.edit-form .form-buttons a:hover {
+    color: #527fce;
+}
